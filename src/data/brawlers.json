@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nome": "Leon",
+        "classificação": "Assassino",
+        "raridade": "Lendário"
+    },
+    {
+        "id": 2,
+        "nome": "Mortis",
+        "classificação": "Assassino",
+        "raridade": "Mítico"
+    },
+    {
+        "id": 3,
+        "nome": "Colt",
+        "classificação": "Atirador",
+        "raridade": "Raro"
+    },
+    {
+        "id": 4,
+        "nome": "Tick",
+        "classificação": "Detonador",
+        "raridade": "Mítico"
+    },
+    {
+        "id": 5,
+        "nome": "El Primo",
+        "classificação": "Lutador",
+        "raridade": "Raro"
+    }
+]

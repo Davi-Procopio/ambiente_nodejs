@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "nome": "Jefferson",
+        "descricao": "Magnata caçador pokemón (esse sabe muito).",
+        "curiosidade": "Sabe imitar todos os pássaros existentes no Brasil na base do assobio.",
+        "rank": 1
+    },
+    {
+        "id": 2,
+        "nome": "João Flávio",
+        "descricao": "Inventor do Linux. Sabe quase de tudo um pouco.",
+        "curiosidade": "Tenha uma gata maior que o cachorro.",
+        "rank": 1
+    },
+    {
+        "id": 3,
+        "nome": "Nelcimar (saudades)",
+        "descricao": "Completava o trio dos cabeças da I1HSD.",
+        "curiosidade": "Trouxe um PS5 pro SENAI, héroi.",
+        "rank": 1
+    },
+    {
+        "id": 4,
+        "nome": "Isaías",
+        "descricao": "Cara mais bravo e assustador da rede SENAI no Brasil.",
+        "curiosidade": "Tem um bigodão estileira.",
+        "rank": "???"
+    }
+    
+]

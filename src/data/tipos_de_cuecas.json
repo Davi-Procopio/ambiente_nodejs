@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "nome": "Cueca Slip",
+        "descrição": "Curta e ajustada.",
+        "vantagens": "Bem ajustada.",
+        "desvantagens": "Falta liberdade."
+    },
+    {
+        "id": 2,
+        "nome": "Cueca Boxer",
+        "descrição": "Comprida.",
+        "vantagens": "Mais confortável e livre.",
+        "desvantagens": "Grande e volumosa."
+    },
+    {
+        "id": 3,
+        "nome": "Cueca Boxer Brief",
+        "descrição": "Meia-comprida.",
+        "vantagens": "Oferece suporte e conforto.",
+        "desvantagens": "Apertadinha."
+    },
+    {
+        "id": 4,
+        "nome": "Samba-Canção",
+        "descrição": "Decoração e troféu no jogo.",
+        "vantagens": "Atraente e rara.",
+        "desvantagens": "Difícil de obter."
+    }
+
+]
